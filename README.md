@@ -1,6 +1,6 @@
-# MMM Turquía — Intranet Misionera & Radio Esperanza
+# MMM Turquía — Intranet & Radio 
 
-Plataforma oficial de intercesión, movilización misionera, boletín interactivo de oración, diario espiritual y transmisión 24/7 para la obra del Movimiento Misionero Mundial en Turquía.
+Plataforma oficial de intercesión, movilización misionera, boletín interactivo de oración, diario espiritual y transmisión 24/7 para la obra del Movimiento Mundial en Turquía.
 
 ## 🚀 Características Principales
 
